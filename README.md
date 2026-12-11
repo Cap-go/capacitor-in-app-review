@@ -122,6 +122,16 @@ Both Apple and Google have strict guidelines about when and how often the review
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-app-update`](https://github.com/Cap-go/capacitor-app-update) ([docs](https://capgo.app/docs/plugins/app-update/)) — Native in-app rating & review prompt (`SKStoreReviewController` / Play In-App Review) without leaving the app. Use instead of deep-linking users out to the store listing via `capacitor-native-market`.
+- [`@capgo/capacitor-native-market`](https://github.com/Cap-go/capacitor-native-market) ([docs](https://capgo.app/docs/plugins/native-market/)) — Use `capacitor-in-app-review` to prompt for ratings natively inside the app, or `capacitor-native-market` to deep-link users directly to your store listing/developer page.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`requestReview()`](#requestreview)
