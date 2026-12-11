@@ -120,8 +120,6 @@ Both Apple and Google have strict guidelines about when and how often the review
 - The API might not show the dialog if the quota has been reached
 - The dialog will not be shown in debug builds
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -131,6 +129,8 @@ Both Apple and Google have strict guidelines about when and how often the review
 - [`@capgo/capacitor-native-market`](https://github.com/Cap-go/capacitor-native-market) ([docs](https://capgo.app/docs/plugins/native-market/)) — Use `capacitor-in-app-review` to prompt for ratings natively inside the app, or `capacitor-native-market` to deep-link users directly to your store listing/developer page.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
