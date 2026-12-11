@@ -10,7 +10,7 @@ import StoreKit
  */
 @objc(CapgoInAppReviewPlugin)
 public class CapgoInAppReviewPlugin: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.0"
+    private let pluginVersion: String = "9.0.1"
     public let identifier = "CapgoInAppReviewPlugin"
     public let jsName = "CapgoInAppReview"
     public let pluginMethods: [CAPPluginMethod] = [
